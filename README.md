@@ -1,7 +1,5 @@
 # Вариант 7 — учебная виртуальная машина на Python
 
-Нужен Python 3.9 или новее. Дополнительные библиотеки не требуются.
-
 ## Структура
 - `src/main.py` — ассемблер, кодировщик и интерпретатор.
 - `tests/encoding.csv` — четыре теста из спецификации.
@@ -21,22 +19,22 @@
 Размер машинной команды — 5 байт. Поля кодируются согласно таблицам варианта 7.
 
 ## Запуск в CMD
-1. Установите Python 3.9+ с https://www.python.org/downloads/ и отметьте Add Python to PATH.
-2. Распакуйте архив.
-3. Откройте CMD и перейдите в папку проекта: `cd /d C:\путь\к\variant7_python`
-4. Проверьте Python: `python --version`
-5. Запустите тесты: `python src\main.py self-test`
-6. Ассемблируйте команды: `python src\main.py asm tests\encoding.csv build\encoding.bin --test`
-7. Ассемблируйте векторную задачу: `python src\main.py asm tests\vector_and.csv build\vector_and.bin`
-8. Выполните: `python src\main.py run build\vector_and.bin build\memory.xml 500 608`
+1. Установить Python 3.9+ с https://www.python.org/downloads/ и отметьте Add Python to PATH.
+2. Распаковать архив.
+3. Открыть CMD и перейдите в папку проекта: `cd /d C:\путь\к\variant7_python`
+4. Проверить Python: `python --version`
+5. Запустить тесты: `python src\main.py self-test`
+6. Ассемблировать команды: `python src\main.py asm tests\encoding.csv build\encoding.bin --test`
+7. Ассемблировать векторную задачу: `python src\main.py asm tests\vector_and.csv build\vector_and.bin`
+8. Выполнить: `python src\main.py run build\vector_and.bin build\memory.xml 500 608`
 
 В `build\memory.xml` адреса 500–508 должны содержать: `3, 6, 8, 16, 0, 32, 32, 15, 0`.
 
 ## Запуск в Visual Studio
-1. Установите workload «Разработка на Python» через Visual Studio Installer (или используйте терминал Visual Studio).
-2. Откройте папку проекта через «Файл → Открыть → Папку».
-3. Откройте `src/main.py`.
-4. Откройте «Вид → Терминал» и выполняйте команды из раздела CMD. Для Python компиляция не нужна.
+1. Установить workload «Разработка на Python» через Visual Studio Installer (или используйте терминал Visual Studio).
+2. Открыть папку проекта через «Файл → Открыть → Папку».
+3. Открыть `src/main.py`.
+4. Открыть «Вид → Терминал» и выполняйте команды из раздела CMD. Для Python компиляция не нужна.
 
 ## Git
 `git init`
